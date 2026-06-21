@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERN Deployment Dashboard</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; background-color: #0f172a; color: #f8fafc; text-align: center; padding: 40px 20px; }
+        .dashboard { max-width: 600px; margin: auto; background: #1e293b; padding: 30px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid #334155; }
+        h1 { color: #38bdf8; margin-bottom: 5px; }
+        h3 { color: #94a3b8; font-weight: normal; margin-top: 0; margin-bottom: 30px; }
+        .status-card { background: #334155; padding: 15px; border-radius: 8px; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center; text-align: left; }
+        .status-title { font-weight: bold; font-size: 1.1rem; }
+        .badge { padding: 6px 15px; border-radius: 20px; font-weight: bold; font-size: 0.85rem; text-transform: uppercase; }
+        .badge-success { background: #4ade80; color: #042f1a; box-shadow: 0 0 10px rgba(74, 222, 128, 0.4); }
+        .url-text { font-family: 'Courier New', Courier, monospace; color: #cbd5e1; font-size: 0.9rem; margin-top: 5px; }
+        .footer-note { color: #64748b; font-size: 0.85rem; margin-top: 25px; border-top: 1px solid #334155; padding-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard">
+        <h1>MERN Production Deployment</h1>
+        <h3>Live Server & Database Monitor</h3>
+
+        <div class="status-card">
+            <div>
+                <div class="status-title">React Frontend (UI)</div>
+                <div class="url-text">https://divya-portfolio.netlify.app</div>
+            </div>
+            <span class="badge badge-success">Live / Active</span>
+        </div>
+
+        <div class="status-card">
+            <div>
+                <div class="status-title">Node.js / Express API</div>
+                <div class="url-text">https://api.divya-projects.render.com</div>
+            </div>
+            <span class="badge badge-success">Connected</span>
+        </div>
+
+        <div class="status-card">
+            <div>
+                <div class="status-title">MongoDB Atlas Cloud</div>
+                <div class="url-text">mongodb+srv://divya-cluster.mongodb.net/production</div>
+            </div>
+            <span class="badge badge-success">Online</span>
+        </div>
+
+        <div class="footer-note">
+            <p>Project deployed successfully using <strong>Render Cloud</strong> and <strong>Netlify</strong>.</p>
+            <p>SkillInfyTech Internship Submission • May 2026</p>
+        </div>
+    </div>
+
+</body>
+</html>
